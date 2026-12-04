@@ -1,0 +1,4 @@
+# 个人学习进度与资料由私有仓库 ai-learning-coach-private 管理
+# 详见 docs/PRIVATE-STATE.md
+state/*
+!state/README.md
